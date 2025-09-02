@@ -1,0 +1,138 @@
+/* Start Variables */
+:root {
+--mainBackgroundColor: #241244;
+--mainTextColor: #d2cfe2;
+--secondTextColor: #2b2871;
+}
+/* End Variables */
+/* Start Global Rules */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  transition: all 0.3s ease-in;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+    font-family: "Ubuntu Mono", monospace;
+}
+
+ul {
+  list-style: none;
+}
+
+.container {
+  padding-left: 15px;
+  padding-right: 15px;
+  margin-left: auto;
+  margin-right: auto;
+}
+/* Small */
+@media (min-width: 768px) {
+  .container {
+    width: 750px;
+  }
+}
+/* Medium */
+@media (min-width: 992px) {
+  .container {
+    width: 970px;
+  }
+}
+/* Large */
+@media (min-width: 1200px) {
+  .container {
+    width: 1170px;
+  }
+}
+
+header {
+  position: absolute;
+  width: 100%;
+  padding: 20px 0px;
+  z-index: 2;
+}
+
+header .container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+header .logo h1 {
+  color: var(--mainTextColor);
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  font-size: 25px;
+}
+
+header .container ul {
+  display: flex;
+}
+header .container ul li {
+  padding: 10px 20px;
+  color: var(--mainTextColor);
+  border: 1px solid var(--mainBackgroundColor);
+  margin-right: 5px;
+}
+
+header .container ul li a {
+  color: var(--mainTextColor);
+  text-decoration: none;
+}
+
+header .container ul li a:hover {
+  color: var(--mainBackgroundColor);
+}
+
+.landing {
+  height: 100vh;
+  background-image: url(../imgs/37501116-artistic-wallpaper-digital-art.jpg);
+  background-size: cover;
+  background-position: center;
+  position: relative;
+  color: var(--mainTextColor);
+}
+
+.landing .text {
+  position: absolute;
+  padding: 50px;
+  top: 50%;
+  transform: translateY(-50%);
+  left: 250px;
+}
+
+.landing .text p {
+  color: var(--mainTextColor);
+  margin-bottom: 5px;
+}
+.landing .text h1 {
+  margin-top: 0;
+  margin-bottom: 10px;
+  font-size: 45px;
+  font-weight: 100;
+}
+.landing .text button:last-of-type {
+    padding: 10px 15px;
+  background-color: rgba(255 255 255 / 0.1);
+  color: var(--mainTextColor);
+  border: 1px solid rgba(255 255 255 / 0.2);
+  border-radius: 10px;
+}
+.landing .text button:first-of-type {
+  padding: 10px 15px;
+  background-color: rgba(255 255 255 / 0.2);
+  color: var(--mainTextColor);
+  border: none;
+  border-radius: 10px;
+}
+
+.landing .text button:hover{
+  background-color: var(--mainBackgroundColor);
+  transform: scale(1.1);
+}
+/* End Global Rules */
